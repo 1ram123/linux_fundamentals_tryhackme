@@ -91,13 +91,24 @@ echo "I am learning cybersecurity" >> myfile
 cat myfile
 ## 6. Screenshots and Practical Evidence
 
-Screenshots of the TryHackMe exercises and terminal activities will be included in the corresponding task folders.
-The screenshots will demonstrate:
-- Completion of practical questions.
-- Use of Linux commands.
-- Searching within files.
-- File reading and output redirection.
-- Final room completion status.
+## 6. Screenshots and Practical Evidence
+
+The following screenshots provide evidence of my practical work during the TryHackMe Linux Fundamentals Part 1 room.
+
+### Screenshot 1
+![Screenshot 1](screenshots/Screenshot%201.png)
+
+### Screenshot 2
+![Screenshot 2](screenshots/Screenshot%202.png)
+
+### Screenshot 3
+![Screenshot 3](screenshots/Screenshot%203.png)
+
+### Screenshot 4
+![Screenshot 4](screenshots/Screenshot%204.png)
+
+### Screenshot 5
+![Screenshot 5](screenshots/Screenshot%205.png)
 
 ## 7. What I Learned
 
